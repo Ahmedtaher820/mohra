@@ -1,0 +1,31 @@
+{
+  "name": "mohra",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "nuxt": "^4.2.1",
+    "nuxt-rating": "^0.1.6",
+    "nuxt-swiper": "2.0.1",
+    "vee-validate": "^4.15.1",
+    "vue": "^3.5.24",
+    "vue-router": "^4.6.3",
+    "vue-tel-input": "^9.5.0",
+    "vue3-star-ratings": "^3.0.5",
+    "yup": "^1.7.1"
+  },
+  "devDependencies": {
+    "@types/vue-tel-input": "^2.1.7",
+    "nodemailer": "^7.0.10",
+    "nuxt-nodemailer": "^1.1.4",
+    "vite-plugin-vuetify": "^2.1.2",
+    "vuetify": "^3.10.11"
+  }
+}

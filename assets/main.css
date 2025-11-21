@@ -1,0 +1,338 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap");
+.ibm-plex-sans-arabic-thin {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-extralight {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-light {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-regular {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-medium {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-semibold {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.ibm-plex-sans-arabic-bold {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  scroll-behavior: smooth;
+}
+body {
+  min-height: 100vh;
+}
+:root {
+  --brand-light: #3f617b;
+  --brand-base: #0f3a5a;
+  --brand-dark: #0c2e48;
+  --swiper-navigation-color: #fff; /* Change to your desired color */
+  --swiper-pagination-color: #fff;
+}
+::part(button-prev),
+::part(button-next) {
+  font-size: 10px !important;
+  color: #fff;
+}
+
+.vue-tel-input {
+  .vti__dropdown {
+    padding: 0 !important;
+    min-width: 75px;
+  }
+  .vti__dropdown-list {
+    width: 454px;
+    top: 36px;
+    left: -12px;
+    min-height: 250px;
+  }
+  &.disabled {
+    background-color: var(--brand-light);
+  }
+}
+.vue-tel-input:focus-within {
+  box-shadow: none;
+}
+
+.signup {
+  padding: 0 24px;
+  width: 90%;
+  margin: 40px auto;
+  border: 1px solid var(--brand-light);
+  padding: 20px;
+  border-radius: 8px;
+}
+.get-now {
+  color: var(--brand-base);
+  text-align: center;
+  margin-bottom: 24px;
+}
+.count-down {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+}
+.time-label {
+  font-weight: 600;
+  color: var(--brand-dark);
+}
+.time {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+.unit {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background-color: #921d1d;
+  color: white;
+  font-size: 20px;
+  line-height: 1;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2px;
+}
+.users {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+  font-weight: bold;
+  color: var(--brand-dark);
+}
+.current-people {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid var(--brand-light);
+  border-radius: 6px;
+  padding: 2px 16px;
+  margin: 0 4px;
+}
+.current-people svg {
+  margin-top: 3px;
+}
+.time .text {
+  font-size: 12px;
+}
+
+form h3 {
+  margin: 20px 0 8px;
+}
+.count-of-product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+.product-num {
+  font-weight: 400;
+  font-size: 20px;
+}
+.count-of-product .plus,
+.count-of-product .minus {
+  width: 32px;
+  height: 32px;
+  border-radius: 12px;
+  background: var(--brand-light);
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.minus svg {
+  margin-bottom: 8px;
+}
+label,
+.question-row span {
+  font-size: 16px !important;
+  margin-bottom: 6px !important;
+  display: block;
+}
+.form-inputs {
+  margin: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.form-input {
+  display: flex;
+  flex-direction: column;
+}
+.form-input label {
+  font-size: 14px;
+}
+.err-msg {
+  color: #921d1d;
+  font-size: 13px;
+}
+.form-input .name-input {
+  border: 1px solid var(--brand-light);
+  padding: 6px 8px;
+  height: 40px;
+  border-radius: 6px;
+  outline: none;
+}
+.phone-input {
+  border: 1px solid var(--brand-light);
+  padding: 6px 8px;
+  height: 40px;
+  border-radius: 6px;
+  margin: 4px 0 2px;
+  outline: none;
+}
+select {
+  padding: 6px 8px 6px;
+  outline: none;
+  border-radius: 6px;
+  border: 1px solid var(--brand-light);
+}
+textarea {
+  outline: none;
+  border: 1px solid var(--brand-light);
+  border-radius: 6px;
+}
+.v-btn, .btn {
+  width: 100%;
+  height: 48px;
+  color: white !important;
+  border-radius: 8px;
+  outline: none;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.send-btn {
+  background-color: var(--brand-light) !important;
+  transition: 0.4s;
+  animation: animate 0.5s infinite alternate-reverse;
+}
+.send-btn:hover {
+  background-color: var(--brand-base);
+}
+.whats-btn {
+  background: #25d366;
+  border: 1px solid #25d366;
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-decoration: none;
+  /* animation: animate 0.5s infinite alternate-reverse; */
+}
+@keyframes animate {
+  100% {
+    transform: scale(1.05);
+  }
+}
+.whats-btn svg {
+  width: 22px;
+  height: 22px;
+}
+.yes-no-toggle {
+  position: relative;
+  width: 64px;
+  height: 32px;
+}
+
+.content {
+  display: flex;
+  gap: 10px;
+}
+.content div {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.5s;
+  border: 1px solid var(--brand-light);
+  border-radius: 6px;
+}
+.content .active {
+  background: var(--brand-base);
+  color: white;
+}
+.yesno {
+  display: flex;
+  gap: 8px;
+}
+.question {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.note {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+}
+.note-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 14px;
+}
+.note-content > div {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.vue3-star-ratings svg {
+  width: 16px;
+  height: 16px;
+}
+.star-text {
+  color: #777;
+}
+.swiper {
+  overflow: auto !important;
+}
